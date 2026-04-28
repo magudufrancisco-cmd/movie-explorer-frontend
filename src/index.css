@@ -1,0 +1,29 @@
+html,
+body,
+#root {
+  background-color: black !important;
+  color: white !important;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: black !important;
+  color: white !important;
+}
+
+.card {
+  background-color: #111 !important;
+  color: white !important;
+  border: 1px solid #333 !important;
+}
+
+input {
+  background-color: #222 !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+input::placeholder {
+  color: #aaa !important;
+}
